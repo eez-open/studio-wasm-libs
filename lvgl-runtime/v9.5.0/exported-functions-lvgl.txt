@@ -1950,3 +1950,16 @@ _lv_win_add_title
 _lv_win_get_header
 _lv_win_add_button
 _lv_win_get_content
+_lv_gif_create
+_lv_gif_set_color_format
+_lv_gif_set_src
+_lv_gif_restart
+_lv_gif_pause
+_lv_gif_resume
+_lv_gif_is_loaded
+_lv_gif_get_loop_count
+_lv_gif_set_loop_count
+_lv_gif_set_auto_pause_invisible
+_lv_gif_get_size
+_lv_gif_get_frame_count
+_lv_gif_get_current_frame_index

@@ -523,6 +523,24 @@ EM_PORT_API(void) lvglObjInvalidate(lv_obj_t *obj) {
     lv_obj_invalidate(obj);
 }
 
+// 0 is infinite, n plays the GIF n times
+EM_PORT_API(void) lvglGifSetLoopCount(lv_obj_t *obj, int32_t count) {
+#if LV_USE_GIF
+#if LVGL_VERSION_MAJOR >= 9
+    lv_gif_set_loop_count(obj, count);
+#else
+    // LVGL 8 has no lv_gif_set_loop_count
+    lv_gif_t *gif = (lv_gif_t *)obj;
+    if (gif->gif) {
+        gif->gif->loop_count = count;
+    }
+#endif
+#else
+    LV_UNUSED(obj);
+    LV_UNUSED(count);
+#endif
+}
+
 EM_PORT_API(void) lvglDeleteScreenOnUnload(unsigned screenIndex) {
     eez_flow_delete_screen_on_unload(screenIndex);
 }
