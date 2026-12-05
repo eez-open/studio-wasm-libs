@@ -461,6 +461,10 @@ EM_PORT_API(void) stopScript() {
     eez::flow::stop();
 }
 
+static void onStopScript(eez::flow::FlowState *) {
+    stopScript();
+}
+
 EM_PORT_API(void) onMessageFromDebugger(char *messageData, uint32_t messageDataSize) {
     eez::flow::processDebuggerInput(messageData, messageDataSize);
 }
@@ -696,7 +700,7 @@ extern "C" void flowInit(uint32_t wasmModuleId, uint32_t debuggerMessageSubscipt
     eez::flow::writeDebuggerBufferHook = writeDebuggerBuffer;
     eez::flow::finishToDebuggerMessageHook = finishToDebuggerMessage;
     eez::flow::replacePageHook = replacePageHook;
-    eez::flow::stopScriptHook = stopScript;
+    eez::flow::stopScriptHook = onStopScript;
     eez::flow::getLvglObjectFromIndexHook = getLvglObjectFromIndex;
     eez::flow::getLvglScreenByNameHook = getLvglScreenByName;
     eez::flow::getLvglObjectByNameHook = getLvglObjectByName;

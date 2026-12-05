@@ -77,6 +77,10 @@ EM_PORT_API(void) stopScript() {
     eez::flow::stop();
 }
 
+static void onStopScript(eez::flow::FlowState *) {
+    stopScript();
+}
+
 namespace eez {
     namespace flow {
         void executeScpiComponent(FlowState *flowState, unsigned componentIndex);
@@ -99,7 +103,7 @@ EM_PORT_API(void) init(uint32_t wasmModuleId, uint32_t debuggerMessageSubsciptio
     eez::flow::writeDebuggerBufferHook = writeDebuggerBuffer;
     eez::flow::finishToDebuggerMessageHook = finishToDebuggerMessage;
 
-    eez::flow::stopScriptHook = stopScript;
+    eez::flow::stopScriptHook = onStopScript;
     eez::flow::showKeyboardHook = eez::gui::showKeyboard;
     eez::flow::showKeypadHook = eez::gui::showKeypad;
     eez::flow::registerComponent(eez::flow::defs_v3::COMPONENT_TYPE_SCPI_ACTION, eez::flow::executeScpiComponent);

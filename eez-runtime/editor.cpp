@@ -44,7 +44,7 @@ static const uint8_t *g_editorAssets;
 
 // a flow error never stops the editor: the widget is drawn with what its
 // properties evaluated to
-static void editorStopScript() {
+static void editorStopScript(eez::flow::FlowState *) {
 }
 
 // The scroll positions set in the editor (editorSetScrollPositions): pairs of
