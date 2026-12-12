@@ -11,8 +11,6 @@ namespace eez {
         const uint8_t *eezAssets = assets;
         const uint32_t eezAssetsSize = sizeof(assets);
 
-        const EnumItem *g_enumDefinitions[] = { nullptr };
-
         const int EEZ_DATA_ID_KEYPAD_EDIT_UNIT = DATA_ID_KEYPAD_EDIT_UNIT;
         const int EEZ_DATA_ID_KEYPAD_TEXT = DATA_ID_KEYPAD_TEXT;
         const int EEZ_DATA_ID_ALERT_MESSAGE = DATA_ID_ALERT_MESSAGE;
