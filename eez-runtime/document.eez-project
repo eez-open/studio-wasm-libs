@@ -217,15 +217,6 @@
       "implementationType": "native"
     },
     {
-      "objID": "6ca659b8-9635-449e-f756-ba43c514e126",
-      "components": [],
-      "connectionLines": [],
-      "localVariables": [],
-      "id": 5,
-      "name": "drag_overlay",
-      "implementationType": "native"
-    },
-    {
       "objID": "bfeae8fc-5133-4c04-fb5d-181ef06eecd3",
       "components": [],
       "connectionLines": [],

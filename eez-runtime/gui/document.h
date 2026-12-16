@@ -54,7 +54,6 @@ enum ActionsEnum {
     ACTION_ID_NO = 2,
     ACTION_ID_CANCEL = 3,
     ACTION_ID_EDIT = 4,
-    ACTION_ID_DRAG_OVERLAY = 5,
     ACTION_ID_SCROLL = 6,
     ACTION_ID_KEYPAD_KEY = 7,
     ACTION_ID_KEYPAD_BACK = 8,
@@ -73,7 +72,6 @@ void action_yes();
 void action_no();
 void action_cancel();
 void action_edit();
-void action_drag_overlay();
 void action_scroll();
 void action_keypad_key();
 void action_keypad_back();

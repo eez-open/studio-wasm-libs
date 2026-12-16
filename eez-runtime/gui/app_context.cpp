@@ -15,7 +15,6 @@ namespace eez {
         const int EEZ_DATA_ID_KEYPAD_TEXT = DATA_ID_KEYPAD_TEXT;
         const int EEZ_DATA_ID_ALERT_MESSAGE = DATA_ID_ALERT_MESSAGE;
 
-        const int EEZ_ACTION_ID_DRAG_OVERLAY = ACTION_ID_DRAG_OVERLAY;
         const int EEZ_ACTION_ID_EDIT = ACTION_ID_EDIT;
         const int EEZ_ACTION_ID_SCROLL = ACTION_ID_SCROLL;
 

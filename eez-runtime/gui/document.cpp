@@ -28,7 +28,7 @@ ActionExecFunc g_actionExecFunctions[] = {
     action_no,
     action_cancel,
     action_edit,
-    action_drag_overlay,
+    0,
     action_scroll,
     action_keypad_key,
     action_keypad_back,
