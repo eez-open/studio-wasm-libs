@@ -28,7 +28,7 @@ NumericKeypad *startNumericKeypad(
 ) {
 	g_activeKeypad = &g_numericKeypad;
 	g_numericKeypad.init(appContext, label, value, options, okFloat, okUint32, cancel);
-	appContext->pushPage(options.pageId, &g_numericKeypad);
+	appContext->pushPage(options.pageId, PAGE_ANIMATION_FADE, &g_numericKeypad);
 	return &g_numericKeypad;
 }
 
@@ -36,7 +36,7 @@ void startTextKeyboard(const char *label, const char *text, int minChars_, int m
     auto appContext = getAppContextFromId(APP_CONTEXT_ID_DEVICE);
 	g_activeKeypad = &g_textKeyboard;
 	g_textKeyboard.start(appContext, label, text, minChars_, maxChars_, isPassword_, ok, cancel, setDefault);
-	appContext->pushPage(PAGE_ID_KEYBOARD, &g_textKeyboard);
+	appContext->pushPage(PAGE_ID_KEYBOARD, PAGE_ANIMATION_FADE, &g_textKeyboard);
 }
 
 void executeNumericKeypadOptionHook(int optionActionIndex) {
