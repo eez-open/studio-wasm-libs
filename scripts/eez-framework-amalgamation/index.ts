@@ -96,8 +96,7 @@ const CONFIG = {
         "flow/components/roller_widget.cpp",
         "flow/components/roller_widget.h",
         "flow/components/user_widget.cpp",
-        "flow/components/yt_chart_widget.h",
-        "flow/components/scope_chart_widget.h",
+        "flow/components/chart_widget.h",
         "flow/components/show_page.cpp",
         "flow/components/show_page.h"
     ],
@@ -121,6 +120,7 @@ const CONFIG = {
         "flow/debugger.h",
         "flow/expression.h",
         "flow/flow.h",
+        "flow/yt_history.h",
         "flow/hooks.h",
         "flow/operations.h",
         "flow/queue.h",
